@@ -52,7 +52,7 @@ export default function Footer() {
                   <span className="text-yellow-400">TEL:</span> 0952-20-8313
                 </p>
                 <p className="mt-4">
-                  <span className="text-yellow-400">FAX:</span> 0952-20-8315
+                  <span className="text-yellow-400">FAX:</span> 0952-20-8313
                 </p>
                
               </div>

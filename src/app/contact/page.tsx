@@ -68,7 +68,7 @@ export default function ContactPage() {
                   </p>
                   <p className="text-gray-600 text-lg leading-relaxed">
                     <span className="font-semibold text-gray-800">FAX</span><br />
-                    FAX: 0952-20-8315
+                    FAX: 0952-20-8313
                   </p>
                  
                 </div>
